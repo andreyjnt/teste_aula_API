@@ -1,0 +1,13 @@
+{
+  "name": "serverless-aula15",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "vercel": "^68.2.0"
+  }
+}
